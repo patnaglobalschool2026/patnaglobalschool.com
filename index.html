@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patna Global School | Learn. Discover. Lead.</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root { --navy: #1a2e5a; --gold: #c5a059; }
+        body { font-family: 'Inter', sans-serif; scroll-behavior: smooth; }
+        .font-serif { font-family: 'Playfair Display', serif; }
+        .bg-navy { background-color: var(--navy); }
+        .text-navy { color: var(--navy); }
+        .bg-gold { background-color: var(--gold); }
+        .text-gold { color: var(--gold); }
+        
+        .hero-bg { 
+            background: linear-gradient(rgba(26, 46, 90, 0.8), rgba(0, 0, 0, 0.7)), url('https://images.unsplash.com/photo-1546410531-bb4caa6b424d?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+        .notice-scroll { height: 350px; overflow-y: auto; }
+        .card-hover:hover { transform: translateY(-5px); transition: all 0.3s ease; }
+    </style>
+</head>
+<body class="bg-slate-50 text-gray-900">
+
+    <!-- Top Bar -->
+    <div class="bg-black text-white py-2 text-sm hidden md:block">
+        <div class="container mx-auto px-6 flex justify-between items-center">
+            <div>
+                <i class="fas fa-phone-alt text-gold mr-2"></i> +91 9182485922
+                <span class="mx-4 text-gray-600">|</span>
+                <i class="fas fa-envelope text-gold mr-2"></i> patnaglobalschool@gmail.com
+            </div>
+            <div class="flex items-center space-x-4">
+                <span class="text-gray-400 text-xs">Follow us:</span>
+                <a href="https://www.instagram.com/patna_global_school/" target="_blank" class="hover:text-gold transition"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.youtube.com/@Patna_Global_School" target="_blank" class="hover:text-gold transition"><i class="fab fa-youtube"></i></a>
+                <span class="bg-gold text-navy px-3 py-1 font-bold rounded ml-2">Est. 2026</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="bg-white shadow-xl sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-3 flex justify-between items-center">
+            <div class="flex items-center">
+                <img src="logo.png" alt="Logo" class="h-16 w-16 md:h-20 md:w-20 mr-3">
+                <div class="leading-tight">
+                    <h1 class="text-xl md:text-2xl font-bold text-navy tracking-tighter">PATNA GLOBAL SCHOOL</h1>
+                    <p class="text-[10px] md:text-xs font-bold text-gold tracking-[0.2em] uppercase">Learn • Discover • Lead</p>
+                </div>
+            </div>
+            
+            <div class="hidden lg:flex space-x-6 font-semibold text-navy items-center">
+                <a href="#home" class="hover:text-gold transition">Home</a>
+                <a href="#about" class="hover:text-gold transition">About Us</a>
+                <a href="#academics" class="hover:text-gold transition">Academics</a>
+                <a href="#grades" class="hover:text-gold transition">Grades</a>
+                <a href="#notices" class="hover:text-gold transition">Notice</a>
+                <a href="#contact" class="hover:text-gold transition">Contact</a>
+                <a href="#admission" class="bg-navy text-white px-5 py-2 rounded-full hover:bg-gold hover:text-navy transition shadow-md border-2 border-transparent">Admission 2026</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home / Hero Section -->
+    <header id="home" class="hero-bg h-[600px] flex items-center text-white">
+        <div class="container mx-auto px-6 text-center md:text-left">
+            <div class="max-w-3xl">
+                <h2 class="text-gold font-bold tracking-widest mb-4 uppercase animate-pulse">Admissions Open 2026-27</h2>
+                <h3 class="text-5xl md:text-7xl font-serif mb-6 leading-tight">Nurturing Minds for a <span class="text-gold">Global Future.</span></h3>
+                <p class="text-xl mb-8 opacity-90 font-light italic">"A journey of a thousand miles begins with a single step at Patna Global School."</p>
+                <div class="flex flex-wrap gap-4 justify-center md:justify-start">
+                    <a href="#admission" class="bg-gold text-navy px-8 py-4 rounded font-bold text-lg hover:bg-white transition shadow-2xl">Apply Now</a>
+                    <div class="flex items-center space-x-4 bg-navy/50 px-6 py-4 rounded backdrop-blur-sm border border-white/20">
+                        <span class="text-sm font-bold">Watch our story:</span>
+                        <a href="https://www.youtube.com/@Patna_Global_School" target="_blank" class="text-2xl text-red-500 hover:scale-110 transition"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Us Section -->
+  <!-- Leadership Section -->
+    <section id="leadership" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-gold font-bold uppercase tracking-widest mb-2">Our Leadership</h2>
+                <h3 class="text-4xl font-serif text-navy tracking-tight">Visionaries Behind PGS</h3>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12">
+                <!-- Director Profile -->
+                <div class="bg-slate-50 p-10 rounded-2xl border-t-8 border-navy shadow-lg card-hover">
+                    <div class="flex items-center mb-6">
+                        <div class="h-16 w-16 bg-navy rounded-full flex items-center justify-center text-gold text-2xl shadow-inner">
+                            <i class="fas fa-user-tie"></i>
+                        </div>
+                        <div class="ml-4">
+                            <h4 class="text-2xl font-bold text-navy">Mr. Bhushan Kumar</h4>
+                            <p class="text-gold font-bold uppercase text-xs tracking-widest">Director</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 leading-relaxed text-justify italic">
+                        Mr. Bhushan Kumar is the visionary leader driving the growth and excellence of Patna Global School. He believes that modern education should be a bridge between traditional values and global opportunities, ensuring that every student is prepared for the challenges of the future. Under his dedicated leadership, the school has integrated advanced technology to enhance the learning environment while maintaining a strong focus on holistic child development. He is committed to providing world-class infrastructure and a safe, tech-enabled campus where students can thrive intellectually and socially. His ultimate mission is to build a premier institution that nurtures the innovators and leaders of tomorrow through constant support and strategic guidance.
+                    </p>
+                </div>
+
+                <!-- Principal Profile -->
+                <div class="bg-slate-50 p-10 rounded-2xl border-t-8 border-gold shadow-lg card-hover">
+                    <div class="flex items-center mb-6">
+                        <div class="h-16 w-16 bg-gold rounded-full flex items-center justify-center text-navy text-2xl shadow-inner">
+                            <i class="fas fa-user-graduate"></i>
+                        </div>
+                        <div class="ml-4">
+                            <h4 class="text-2xl font-bold text-navy">Mrs. Poonam Kumari</h4>
+                            <p class="text-navy font-bold uppercase text-xs tracking-widest">Principal</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 leading-relaxed text-justify italic">
+                        Mrs. Poonam Kumari leads our academic wing with a deep passion for creating a student-centric and vibrant learning environment. She focuses on nurturing the unique creative and intellectual potential of every child, ensuring they receive the individual attention required for true growth. With her vast experience in education, she maintains a disciplined yet supportive atmosphere that prioritizes character building alongside academic success. She is working tirelessly to guide a faculty that balances rigorous academic studies with sports and the arts for a truly holistic education. Her goal is to ensure that every student at Patna Global School graduates with the confidence and knowledge needed to excel in their global journey.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Notice Board Section -->
+    <section id="notices" class="py-20 bg-slate-100">
+        <div class="container mx-auto px-6">
+            <div class="bg-white rounded-2xl shadow-2xl overflow-hidden flex flex-col md:flex-row border border-gray-200">
+                <div class="md:w-1/3 bg-navy text-white p-10 flex flex-col justify-center relative overflow-hidden">
+                    <div class="relative z-10">
+                        <i class="fas fa-bell text-5xl text-gold mb-6"></i>
+                        <h3 class="text-3xl font-serif mb-4">Notice Board</h3>
+                        <p class="opacity-70 italic font-light leading-relaxed">"Keep up with our latest updates, holiday schedules, and event announcements."</p>
+                    </div>
+                    <i class="fas fa-bullhorn absolute -bottom-10 -left-10 text-9xl text-white/5"></i>
+                </div>
+                <div class="md:w-2/3 p-10 notice-scroll bg-[url('https://www.transparenttextures.com/patterns/white-paper.png')]">
+                    <div class="<!-- Notice Entry: Rakhi & Mehndi Competition -->
+<div class="flex gap-4 border-b border-dashed border-gray-300 pb-6 items-start bg-gold/5 p-4 rounded-lg">
+    <div class="bg-gold text-navy font-bold p-3 rounded h-fit text-center min-w-[75px] shadow-md">
+        <span class="block text-xl">27</span>
+        <span class="text-[10px] uppercase tracking-tighter">August, 2026 Thursday</span>
+    </div>
+    <div class="flex-1">
+        <div class="flex items-center mb-1">
+            <span class="bg-red-600 text-white text-[10px] font-bold px-2 py-0.5 rounded mr-2 uppercase animate-pulse">Upcoming Event</span>
+            <h4 class="font-bold text-navy text-lg leading-tight">Rakhi & Mehndi Competition</h4>
+        </div>
+        <p class="text-gray-700 text-sm mb-2">
+            The school is organizing a creative <b>Rakhi Making</b> and <b>Mehndi Design</b> competition for students. Showcase your artistic skills and celebrate our traditions!
+        </p>
+        <div class="flex items-center gap-4 text-xs font-semibold text-navy">
+            <span><i class="far fa-clock text-gold mr-1"></i> Time: After Lunch Break</span>
+            <span><i class="fas fa-map-marker-alt text-gold mr-1"></i> Venue: School Campus</span>
+        </div>
+    </div>
+</div>
+
+<!-- Notice Entry: Previous Notice (Registration) -->
+<div class="flex gap-4 border-b border-dashed border-gray-300 pb-6 items-start pt-4 px-4">
+    <div class="bg-navy text-gold font-bold p-3 rounded h-fit text-center min-w-[75px] shadow-md opacity-80">
+        <span class="block text-xl">2026</span>
+        <span class="text-[10px] uppercase">Session</span>
+    </div>
+    <div>
+        <h4 class="font-bold text-navy text-lg">Online Registration Open</h4>
+        <p class="text-gray-600 text-sm mb-2">Registration for the 2026-27 academic year has officially started. Visit the office for details.</p>
+        <a href="#admission" class="text-gold text-xs font-bold uppercase underline hover:text-navy transition">Register Now</a>
+    </div>
+</div>">
+                        <div class="flex gap-4 border-b border-dashed border-gray-300 pb-6 items-start">
+                            <div class="bg-navy text-gold font-bold p-3 rounded h-fit text-center min-w-[75px] shadow-md">
+                                <span class="block text-xl">2026</span><span class="text-[10px] uppercase">Session</span>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-navy text-lg">Online Registration Open</h4>
+                                <p class="text-gray-600 text-sm mb-2">Registration for the 2026-27 academic year has officially started. Visit the campus for details.</p>
+                                <a href="#admission" class="text-gold text-xs font-bold uppercase underline">Register Now</a>
+                            </div>
+                        </div>
+                        <div class="flex gap-4 border-b border-dashed border-gray-300 pb-6 items-start">
+                            <div class="bg-gold text-navy font-bold p-3 rounded h-fit text-center min-w-[75px] shadow-md">
+                                <span class="block text-xl">NEW</span><span class="text-[10px] uppercase">Update</span>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-navy text-lg">Follow us on YouTube</h4>
+                                <p class="text-gray-600 text-sm mb-2">Subscribe to <b>@Patna_Global_School</b> to watch our school activities and campus tours.</p>
+                                <a href="https://www.youtube.com/@Patna_Global_School" target="_blank" class="text-navy text-xs font-bold uppercase underline">Visit Channel</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="academics" class="py-20 bg-white">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-gold font-bold uppercase tracking-widest mb-2">Our Campus</h2>
+            <h3 class="text-4xl font-serif text-navy mb-12 tracking-tight">Academic Gallery</h3>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=500&q=60" class="h-64 w-full object-cover rounded-lg shadow-lg card-hover" alt="Campus">
+                <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=500&q=60" class="h-64 w-full object-cover rounded-lg shadow-lg card-hover" alt="Library">
+                <img src="https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&w=500&q=60" class="h-64 w-full object-cover rounded-lg shadow-lg card-hover" alt="Classroom">
+                <img src="https://images.unsplash.com/photo-1516534775068-ba3e7458af70?auto=format&fit=crop&w=500&q=60" class="h-64 w-full object-cover rounded-lg shadow-lg card-hover" alt="Lab">
+            </div>
+        </div>
+    </section>
+
+    <!-- Admission & Contact -->
+    <!-- Contact Info -->
+<div id="contact" class="lg:w-1/2">
+    <h2 class="text-gold font-bold uppercase tracking-widest mb-2">Get In Touch</h2>
+    <h3 class="text-4xl font-serif mb-8">Contact & Visit Us</h3>
+    <div class="space-y-6 mb-10">
+        <!-- Exact Address from your Syllabus -->
+        <div class="flex items-start">
+            <i class="fas fa-map-marker-alt text-gold mt-1.5 mr-4 text-xl"></i>
+            <div>
+                <p class="font-bold text-sky blue text-lg">Patna Global School</p>
+                <p class="opacity-80 leading-relaxed">
+                    East Ashochak, Jakariyapur,<br>
+                    Patna, Bihar - 800007<br>
+                    <span class="text-gold text-sm font-semibold italic">Landmark: Near Golden Resort</span>
+                </p>
+            </div>
+        </div>
+        
+        <div class="flex items-start">
+            <i class="fas fa-phone-alt text-gold mt-1.5 mr-4 text-xl"></i>
+            <p class="opacity-80">+91 9182485922</p>
+        </div>
+
+        <div class="flex items-start">
+            <i class="fas fa-envelope text-gold mt-1.5 mr-4 text-xl"></i>
+            <p class="opacity-80">patnaglobalschool@gmail.com</p>
+        </div>
+    </div>
+
+    <!-- Interactive Google Map -->
+  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3212.409758540712!2d85.17540974853517!3d25.58276602399078!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39f2a7c5bee2cb6b%3A0x1608546f1cfeaf0d!2sPatna%20Global%20School!5e0!3m2!1sen!2sin!4v1787253672984!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                    </div>
+                </div>
+
+                <!-- Admission Form -->
+                <div class="lg:w-1/2 bg-white p-10 rounded-2xl shadow-2xl text-navy">
+                    <h4 class="text-2xl font-bold mb-6 text-center">Admission Inquiry</h4>
+                    <form class="space-y-4">
+                        <input type="text" placeholder="Parent Name" class="w-full p-4 bg-slate-50 border rounded outline-none focus:border-gold transition">
+                        <input type="text" placeholder="Student Name" class="w-full p-4 bg-slate-50 border rounded outline-none focus:border-gold transition">
+                        <input type="email" placeholder="Email Address" class="w-full p-4 bg-slate-50 border rounded outline-none focus:border-gold transition">
+                        <select class="w-full p-4 bg-slate-50 border rounded outline-none focus:border-gold transition">
+                            <option>Select Class</option>
+                            <option>Nursery - UKG</option>
+                            <option>Class 1 - 5</option>
+                            <option>Class 6 - 8</option>
+                        </select>
+                        <button class="w-full bg-gold text-navy font-bold py-4 rounded shadow-xl hover:bg-navy hover:text-white transition uppercase tracking-widest">Submit Inquiry</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white py-12 text-center border-t-8 border-navy">
+        <div class="container mx-auto px-6">
+            <img src="logo.png" alt="Logo" class="h-24 w-24 mx-auto mb-6 brightness-110">
+            <h4 class="text-2xl font-serif mb-2 tracking-tight">PATNA GLOBAL SCHOOL</h4>
+            <p class="text-gold font-bold tracking-[0.3em] mb-8 uppercase text-sm">Learn • Discover • Lead</p>
+            
+            <div class="flex justify-center space-x-8 mb-10 text-3xl">
+                <a href="https://www.instagram.com/patna_global_school/" target="_blank" class="hover:text-gold transition transform hover:scale-110"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.youtube.com/@Patna_Global_School" target="_blank" class="hover:text-gold transition transform hover:scale-110"><i class="fab fa-youtube"></i></a>
+                <a href="#" class="hover:text-gold transition transform hover:scale-110"><i class="fab fa-whatsapp"></i></a>
+            </div>
+            
+            <p class="text-gray-500 text-xs mt-4">&copy; 2026 Patna Global School. All Rights Reserved. <br>Jakariyapur, Patna.</p>
+        </div>
+    </footer>
+<!-- Grades & Curriculum Section -->
+    <section id="grades" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-gold font-bold uppercase tracking-widest mb-2">Academic Excellence</h2>
+                <h3 class="text-4xl font-serif text-navy tracking-tight">Our Grades & Curriculum</h3>
+                <p class="text-gray-600 mt-4 max-w-2xl mx-auto">Click on the classes below to view the session 2026-2027 curriculum breakdown.</p>
+            </div>
+
+            <!-- Grade Grid -->
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+                
+                <!-- Foundation Years -->
+                <div class="bg-slate-50 p-6 rounded-xl border border-gray-100 text-center card-hover">
+                    <span class="text-navy font-bold block mb-1">Play Group</span>
+                    <p class="text-[10px] text-gold uppercase font-bold mb-4">Foundation</p>
+                    <button class="text-xs bg-gray-200 text-gray-500 px-4 py-2 rounded-full cursor-not-allowed">Coming Soon</button>
+                </div>
+
+                <div class="bg-slate-50 p-6 rounded-xl border border-gray-100 text-center card-hover">
+                    <span class="text-navy font-bold block mb-1">NC (Nursery)</span>
+                    <p class="text-[10px] text-gold uppercase font-bold mb-4">Foundation</p>
+                    <button class="text-xs bg-gray-200 text-gray-500 px-4 py-2 rounded-full cursor-not-allowed">Coming Soon</button>
+                </div>
+
+                <div class="bg-slate-50 p-6 rounded-xl border border-gray-100 text-center card-hover">
+                    <span class="text-navy font-bold block mb-1">L.K.G</span>
+                    <p class="text-[10px] text-gold uppercase font-bold mb-4">Foundation</p>
+                    <button class="text-xs bg-gray-200 text-gray-500 px-4 py-2 rounded-full cursor-not-allowed">Coming Soon</button>
+                </div>
+
+                <div class="bg-slate-50 p-6 rounded-xl border border-gray-100 text-center card-hover">
+                    <span class="text-navy font-bold block mb-1">U.K.G</span>
+                    <p class="text-[10px] text-gold uppercase font-bold mb-4">Foundation</p>
+                    <button class="text-xs bg-gray-200 text-gray-500 px-4 py-2 rounded-full cursor-not-allowed">Coming Soon</button>
+                </div>
+
+                <!-- Primary Years 1-3 -->
+                <div class="bg-slate-50 p-6 rounded-xl border border-gray-100 text-center card-hover">
+                    <span class="text-navy font-bold block mb-1">Class 1</span>
+                    <p class="text-[10px] text-gold uppercase font-bold mb-4">Primary</p>
+                    <button class="text-xs bg-gray-200 text-gray-500 px-4 py-2 rounded-full cursor-not-allowed">Coming Soon</button>
+                </div>
+
+                <div class="bg-slate-50 p-6 rounded-xl border border-gray-100 text-center card-hover">
+                    <span class="text-navy font-bold block mb-1">Class 2</span>
+                    <p class="text-[10px] text-gold uppercase font-bold mb-4">Primary</p>
+                    <button class="text-xs bg-gray-200 text-gray-500 px-4 py-2 rounded-full cursor-not-allowed">Coming Soon</button>
+                </div>
+
+                <div class="bg-slate-50 p-6 rounded-xl border border-gray-100 text-center card-hover">
+                    <span class="text-navy font-bold block mb-1">Class 3</span>
+                    <p class="text-[10px] text-gold uppercase font-bold mb-4">Primary</p>
+                    <button class="text-xs bg-gray-200 text-gray-500 px-4 py-2 rounded-full cursor-not-allowed">Coming Soon</button>
+                </div>
+
+                <!-- Middle Years 4-8 (WITH SYLLABUS LINKS) -->
+                <div class="bg-white p-6 rounded-xl border-2 border-navy text-center card-hover shadow-lg">
+                    <span class="text-navy font-bold block mb-1">Class 4</span>
+                    <p class="text-[10px] text-gold uppercase font-bold mb-4">Syllabus Available</p>
+                    <a href="Class4_Syllabus.pdf" target="_blank" class="inline-block text-xs bg-navy text-white px-4 py-2 rounded-full hover:bg-gold transition shadow-md">
+                        <i class="fas fa-download mr-1"></i> View Syllabus
+                    </a>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl border-2 border-navy text-center card-hover shadow-lg">
+                    <span class="text-navy font-bold block mb-1">Class 5</span>
+                    <p class="text-[10px] text-gold uppercase font-bold mb-4">Syllabus Available</p>
+                    <a href="Class5_Syllabus.pdf" target="_blank" class="inline-block text-xs bg-navy text-white px-4 py-2 rounded-full hover:bg-gold transition shadow-md">
+                        <i class="fas fa-download mr-1"></i> View Syllabus
+                    </a>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl border-2 border-navy text-center card-hover shadow-lg">
+                    <span class="text-navy font-bold block mb-1">Class 6</span>
+                    <p class="text-[10px] text-gold uppercase font-bold mb-4">Syllabus Available</p>
+                    <a href="Class6_Syllabus.pdf" target="_blank" class="inline-block text-xs bg-navy text-white px-4 py-2 rounded-full hover:bg-gold transition shadow-md">
+                        <i class="fas fa-download mr-1"></i> View Syllabus
+                    </a>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl border-2 border-navy text-center card-hover shadow-lg">
+                    <span class="text-navy font-bold block mb-1">Class 7</span>
+                    <p class="text-[10px] text-gold uppercase font-bold mb-4">Syllabus Available</p>
+                    <a href="Class7_Syllabus.pdf" target="_blank" class="inline-block text-xs bg-navy text-white px-4 py-2 rounded-full hover:bg-gold transition shadow-md">
+                        <i class="fas fa-download mr-1"></i> View Syllabus
+                    </a>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl border-2 border-navy text-center card-hover shadow-lg">
+                    <span class="text-navy font-bold block mb-1">Class 8</span>
+                    <p class="text-[10px] text-gold uppercase font-bold mb-4">Syllabus Available</p>
+                    <a href="Class8_Syllabus.pdf" target="_blank" class="inline-block text-xs bg-navy text-white px-4 py-2 rounded-full hover:bg-gold transition shadow-md">
+                        <i class="fas fa-download mr-1"></i> View Syllabus
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
